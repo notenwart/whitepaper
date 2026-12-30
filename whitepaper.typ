@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "6399029",
+  rev: "a3be3f9",
 )
 
 #emph[This paper says why notenwart exists and what it wants to become. What it can do today is in the
@@ -200,10 +200,13 @@ it, and no telemetry.
 NOTEN + WART → notenwart
 ```
 
-#emph[Noten] is German for sheet music, and a #emph[Wart] is a keeper -- as in #emph[Torwart];, the goalkeeper. In German orchestras and
-bands the #emph[Notenwart] is the member who looks after the sheet music: keeps the library, hands out the parts and
-collects them again. Few people outside music know the word, and even inside the job happens in the background -- until
-a part is missing. notenwart does that job, so that every player finds their part on the stand. Say #emph[NOH-ten-vart];.
+#emph[Noten] is German for sheet music, and a #emph[Wart] is a keeper -- as in #emph[Torwart];, the goalkeeper. English has the same
+old word in #emph[steward] \[18\]. In German orchestras and bands the #emph[Notenwart] is the member who looks after the sheet
+music: keeps the library, hands out the parts and collects them again. Few people outside music know the word, and
+even inside it, the job happens in the background -- until a part is missing. notenwart does that job, so that every
+player finds their part on the stand. Say #emph[NOH-ten-vart];.
+
+The mark is a shield, for the keeper. On it are the lines of a staff and a single note in brass.
 
 == Sources
 <sources>
@@ -249,3 +252,6 @@ estimated (in German). #link("https://miz.org/de/statistiken/verbandlich-organis
 
 \[17\] German Copyright Act (UrhG), section 53 (4), with exceptions, among them copying by hand (in German).
 #link("https://www.gesetze-im-internet.de/urhg/__53.html")
+
+\[18\] DWDS, #emph[Wart];, with the etymological dictionary by Wolfgang Pfeifer (in German).
+#link("https://www.dwds.de/wb/Wart")

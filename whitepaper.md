@@ -200,10 +200,13 @@ it, and no telemetry.
 NOTEN + WART → notenwart
 ```
 
-*Noten* is German for sheet music, and a *Wart* is a keeper – as in *Torwart*, the goalkeeper. In German orchestras and
-bands the *Notenwart* is the member who looks after the sheet music: keeps the library, hands out the parts and
-collects them again. Few people outside music know the word, and even inside the job happens in the background – until
-a part is missing. notenwart does that job, so that every player finds their part on the stand. Say *NOH-ten-vart*.
+*Noten* is German for sheet music, and a *Wart* is a keeper – as in *Torwart*, the goalkeeper. English has the same
+old word in *steward* [18]. In German orchestras and bands the *Notenwart* is the member who looks after the sheet
+music: keeps the library, hands out the parts and collects them again. Few people outside music know the word, and
+even inside it, the job happens in the background – until a part is missing. notenwart does that job, so that every
+player finds their part on the stand. Say *NOH-ten-vart*.
+
+The mark is a shield, for the keeper. On it are the lines of a staff and a single note in brass.
 
 ## Sources
 
@@ -249,6 +252,9 @@ estimated (in German). <https://miz.org/de/statistiken/verbandlich-organisiertes
 
 [17] German Copyright Act (UrhG), section 53 (4), with exceptions, among them copying by hand (in German).
 <https://www.gesetze-im-internet.de/urhg/__53.html>
+
+[18] DWDS, *Wart*, with the etymological dictionary by Wolfgang Pfeifer (in German).
+<https://www.dwds.de/wb/Wart>
 
 ---
 
