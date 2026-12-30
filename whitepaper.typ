@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "fef83dd",
+  rev: "b17f582",
 )
 
 #emph[This paper says why notenwart exists and what it wants to become. What it can do today is in the
@@ -71,8 +71,9 @@ consists of.
 #strong[Apps for the music stand] are excellent at what the single player needs. #emph[forScore] manages, displays and annotates
 sheet music on Apple devices, with setlists and page turning by pedal \[6\]. Its sync belongs to one person: it does not
 share content between users or accounts, as the documentation says \[7\]. #emph[MobileSheets] does much the same on Android,
-Windows, iOS and macOS, and it links tablets in a room, so that one turns the pages of the others \[8\]. Both begin when
-the part is already on the device. How it got there, and whether it is the right one, is somebody else\'s concern.
+Windows, iOS and macOS. It links tablets in a room, so that one turns the pages of the others, and it can pass a
+library on to them without overwriting anybody\'s markings \[8\]. What both know is the library and the device. Who plays
+which part, and who should therefore get what, is somebody else\'s concern.
 
 #strong[IMSLP] has solved another part of the problem, the source. Since 2006 it has gathered more than 900,000 scores that
 are in the public domain or were released by their authors \[9\]. It is a treasure for everyone who plays. It is a
@@ -82,10 +83,10 @@ no place in it.
 #strong[Services for ensembles] come closest. #emph[Newzik] lets an orchestra keep a shared library, assign the parts to groups
 and reserve the score for the conductor; each musician sees their own part and can take it offline \[10\]. In the
 German-speaking world #emph[Musicorum] does something similar for clubs, choirs and orchestras \[11\]. They show that the
-idea is right. Both are offered by a company, and an ensemble that builds its library there depends on that company
-going on and on its terms still suiting them. Newzik states that the music remains the customer\'s property after the
-contract ends and that the data is stored in the EU \[12\], which is more than many others promise. The program itself
-still belongs to someone else.
+idea is right. Both are services that somebody else runs, and an ensemble that builds its library there depends on
+them going on and on their terms still suiting it. Newzik states that the music remains the customer\'s property after
+the contract ends and that the data is stored in the EU \[12\], which is more than many others promise. The program
+itself still belongs to someone else.
 
 #strong[Free programs] exist, too. #emph[SheetAble] is a sheet music organiser for one\'s own server, with accounts for family
 and friends \[13\]; its description knows neither parts nor ensembles. #emph[Sheetopia] is an app for the single player with
