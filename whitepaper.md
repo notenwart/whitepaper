@@ -119,6 +119,16 @@ Six principles come out of this:
 - **People before data.** Pupils are often minors. The library needs to know who plays which instrument, and hardly
   more than that.
 
+### Only what is about music
+
+Accounts, sign-in, notifications, storing and reading documents: every library needs these, and none of it is about
+music. notenwart does not build it again. People and their accounts come from [kernoid](https://kernoid.org), the
+common foundation of the falkOSS projects, and the documents from [aktujo](https://aktujo.org), its archive. What is
+improved there reaches the sheet music, too.
+
+notenwart itself takes care of what only an ensemble knows: works and parts, instruments and desks, programmes,
+markings, loans, and the stand. Whoever installs it still installs one program and does not have to know the others.
+
 ## 5. The vision
 
 Thursday evening, half past seven. The second clarinet is ill. The conductor lends the part to a guest for one

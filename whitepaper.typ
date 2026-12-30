@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "75ee505",
+  rev: "d38ee8e",
 )
 
 #emph[This paper says why notenwart exists and what it wants to become. What it can do today is in the
@@ -118,6 +118,16 @@ Six principles come out of this:
   well as the tablet, and who has borrowed what.
 - #strong[People before data.] Pupils are often minors. The library needs to know who plays which instrument, and hardly
   more than that.
+
+=== Only what is about music
+<only-what-is-about-music>
+Accounts, sign-in, notifications, storing and reading documents: every library needs these, and none of it is about
+music. notenwart does not build it again. People and their accounts come from #link("https://kernoid.org")[kernoid];, the
+common foundation of the falkOSS projects, and the documents from #link("https://aktujo.org")[aktujo];, its archive. What is
+improved there reaches the sheet music, too.
+
+notenwart itself takes care of what only an ensemble knows: works and parts, instruments and desks, programmes,
+markings, loans, and the stand. Whoever installs it still installs one program and does not have to know the others.
 
 == 5. The vision
 <5-the-vision>
