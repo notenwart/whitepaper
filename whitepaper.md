@@ -143,9 +143,9 @@ Thursday evening, half past seven. The second clarinet is ill. The conductor len
 evening. The guest opens a link and plays. Nobody has left the room.
 
 The person who looks after the music comes with a stack of old marches from the attic. The pages are photographed, and
-the library suggests what they are: this is the title, here the flute begins, here the horn. A human being looks it
-over and confirms. In the end it says that the third trombone is missing, before anybody has put the piece on a
-programme.
+the library suggests what they are: this is the title, here the flute begins, here the horn. It does this on the
+library's own computer. No page goes anywhere else unless the ensemble has decided so. A human being looks it over and
+confirms. In the end it says that the third trombone is missing, before anybody has put the piece on a programme.
 
 A teacher at a music school plans the summer concert. What have we got for nine players, not too difficult, that we
 have not played for two years? The programme is put together, and every pupil has it in the right order on the stand
