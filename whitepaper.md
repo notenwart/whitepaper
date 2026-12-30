@@ -28,9 +28,10 @@ to come back.
 
 In most amateur orchestras, choirs and bands one person takes care of this, unpaid and largely unnoticed. They buy,
 copy, sort, hand out, collect, search. A paper from 2023 describes this work, using the example of a symphonic wind
-orchestra. The archive it examined held 351 works in 12,403 single parts, 17,372 pages of music [1]. That is the
-estate of one amateur orchestra. In Germany alone about 75,000 choirs, orchestras and ensembles were organised in
-associations and churches in 2023, with some two million people making music in them [2].
+orchestra. The digital archive it examined held 351 works in 12,403 single parts, 17,372 pages of music, and most of
+the full scores were not even counted [1]. That is one amateur orchestra. On average there are thirty-five parts to a
+piece, and each of them has to reach the right person. In Germany alone about 75,000 choirs, orchestras and ensembles
+were organised in associations and churches in 2023, with some two million people making music in them [2].
 
 What goes wrong is always the same:
 
