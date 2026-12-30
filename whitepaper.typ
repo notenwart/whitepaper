@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "bb44266",
+  rev: "6399029",
 )
 
 #emph[This paper says why notenwart exists and what it wants to become. What it can do today is in the
@@ -180,13 +180,19 @@ There are the children. Which pupil plays in which group is no business of a str
 able to run its library itself or entrust it to someone it knows, and it should be possible to check that the program
 does not report anything.
 
+Not every choir has somebody who can look after a server, and it does not need to. A music school, a town or a
+federation of bands can run one for many, and so can a small company. Since the program is free, an ensemble can move
+from one to the other.
+
 And there is music itself, which has always been passed on by people who copied, arranged and shared. A band in the
 Alps needs other instruments than one on the coast, a gospel choir other fields than a string quartet. If the program
 is open, each can add what they are missing, and all the others have it, too.
 
-notenwart is therefore free software under AGPL-3.0-or-later, published by falkOSS: improvements stay free even when
-somebody offers it as a service. The description of its interface is under MIT, so that any app for the music stand
-may connect to it. There is one edition with everything in it, and no telemetry.
+notenwart is therefore free software. It is published by #link("https://falkoss.org")[falkOSS];, which is being founded to
+work for the common good and measures itself against its #link("https://github.com/falkoss/manifesto")[manifesto];. It is
+under AGPL-3.0-or-later: improvements stay free even when somebody offers it as a service. The description of its
+interface is under MIT, so that any app for the music stand may connect to it. There is one edition with everything in
+it, and no telemetry.
 
 == 7. The name
 <7-the-name>
