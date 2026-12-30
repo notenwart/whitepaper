@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "b17f582",
+  rev: "dfb65a9",
 )
 
 #emph[This paper says why notenwart exists and what it wants to become. What it can do today is in the
@@ -109,12 +109,17 @@ knows these three things, nobody has to hand out files any more. Give a piece to
 has their part. Someone switches from second to first trumpet, and the right music is there. Someone leaves, and their
 access ends with their membership.
 
-Six principles come out of this:
+What has been printed, or lies on a device that never goes online again, nobody can call back. That was no different
+with the copier.
+
+Seven principles come out of this:
 
 - #strong[Only your part.] A player opens the library and sees what is theirs to play. Less to see is what makes it usable.
 - #strong[Structure instead of file names.] Title, composer, arranger, instrument, difficulty and when it was last played
   are information in their own right, so that one can search, plan and notice gaps.
 - #strong[The original stays the original.] A scan is kept as it came. Cut parts and markings are layers on top of it.
+- #strong[Markings have an owner.] What an ensemble has agreed on belongs to the piece and is there the next time it is
+  played. What a player writes for themselves belongs to them, and nobody else sees it.
 - #strong[The stand comes first.] On stage there may be no network, and nobody has a hand free. What is needed there has to
   be on the device, turn its pages quietly and get out of the way.
 - #strong[Paper belongs to it.] Many ensembles will play from paper for a long time. A library has to know the cabinet as
