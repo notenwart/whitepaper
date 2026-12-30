@@ -48,9 +48,10 @@ What goes wrong is always the same:
 
 At first singers shared one large choirbook, which held all the voices. In the Renaissance the partbook spread beside
 it: a volume for a single voice or instrument. It was cheaper to make and handier, and every performer could have
-their own [3]. In 1501 Ottaviano Petrucci in Venice printed the first collection of polyphonic music from movable type
-[4]. Music could now be multiplied, and from the moment it lies on many stands in separate parts, somebody has to keep
-them together.
+their own [3]. They were flimsy, though, and not many of the originals have survived [3]. The lost part is as old as
+the part. In 1501 Ottaviano Petrucci in Venice printed the first collection of polyphonic music from movable type [4].
+Music could now be multiplied, and from the moment it lies on many stands in separate parts, somebody has to keep them
+together.
 
 Large orchestras made a profession of it. An ensemble librarian obtains the music, corrects errors, enters the
 bowings, assembles for each musician a folder with the whole concert, and afterwards takes the folders apart again and
